@@ -1,0 +1,69 @@
+/*================ SERVICES ================*/
+
+.services{
+    padding:120px 8%;
+}
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    margin-top:60px;
+}
+
+.service-card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    padding:40px;
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.service-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 45px rgba(99,102,241,.30);
+}
+
+.service-card i{
+    font-size:50px;
+    color:#06B6D4;
+    margin-bottom:25px;
+}
+
+.service-card h3{
+    font-size:28px;
+    font-family:Poppins;
+    margin-bottom:18px;
+}
+
+
+.service-card p{
+    color:#CBD5E1;
+    line-height:1.8;
+}
+
+
+.service-card::before{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:rgba(99,102,241,.15);
+    border-radius:50%;
+    top:-90px;
+    right:-90px;
+    transition:.5s;
+}
+
+.service-card:hover::before{
+    transform:scale(2);
+}
+
+@media(max-width:768px){
+.services-container{
+    grid-template-columns:1fr;
+    }
+}
